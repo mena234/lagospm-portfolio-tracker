@@ -2,7 +2,7 @@
 
 A project portfolio dashboard for tracking development pipelines, budgets, risks, and team activity. LagosPM brings portfolio-wide reporting and individual project records into one workspace.
 
-**[Open the live demo](https://project-tracker.ramzy.tech/)** · [Developer guide](DEVELOPMENT.md)
+**[Open the live demo](https://lagospm-project-portfolio-tracker.mina299222.chatgpt.site/)** · [Developer guide](DEVELOPMENT.md)
 
 ## What you can explore
 
